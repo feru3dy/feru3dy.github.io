@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ふぇる 公式ページ</title>
 <meta name="description" content="APEXをメインに、ランク配信・キル集・解説・コーチングをしている「ふぇる」の公式ページ。実績、感度設定、使用デバイス、各SNSへのリンクをまとめています。">
-<meta name="theme-color" content="#0a0b12">
+<meta name="theme-color" content="#8b8fe6">
 <link rel="canonical" href="https://feru3dy.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ふぇる 公式ページ">
@@ -18,355 +18,315 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
 <style>
 :root{
-  color-scheme:dark;
-  --bg:#0a0b12; --panel:#141726; --panel2:#1b1f33; --line:#2a2f49;
-  --text:#eef0fb; --sub:#a5abc6;
-  --peri:#aab2ff; --peri-deep:#6f7ae8; --red:#ff4257;
-  --en:"Chakra Petch","Zen Kaku Gothic New",sans-serif;
+  color-scheme:light;
+  --hair:#8b8fe6;
+  --hair-light:#c3c6f4;
+  --ink:#16151d;
+  --paper:#fbfbfe;
+  --dress:#17161f;
+  --red:#c8323c;
+  --line:rgba(22,21,29,.18);
   --jp:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+  --big:"Dela Gothic One","Zen Kaku Gothic New",sans-serif;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{
-  background-color:var(--bg);
-  background-image:
-    linear-gradient(rgba(170,178,255,.035) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(170,178,255,.035) 1px,transparent 1px);
-  background-size:48px 48px;
-  color:var(--text);
-  font:400 16px/1.8 var(--jp);
-  overflow-wrap:anywhere;
-  line-break:strict;
-  word-break:auto-phrase;
-}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{background:var(--hair);color:var(--ink);font:500 16px/1.75 var(--jp);overflow-x:clip;overflow-wrap:anywhere;line-break:strict;word-break:auto-phrase}
 img{display:block;max-width:100%;height:auto}
-a{color:var(--peri)}
-:focus-visible{outline:2px solid var(--peri);outline-offset:3px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 ul{list-style:none}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
 
-/* 上の帯 */
-.bar{position:sticky;top:0;z-index:10;background:rgba(10,11,18,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:900;font-size:17px;white-space:nowrap}
-.brand img{width:34px;height:34px;border-radius:50%;border:1px solid var(--peri)}
-.brand small{font:600 11px var(--en);letter-spacing:.18em;color:var(--sub)}
-.nav{display:flex;gap:22px}
-.nav a{font:600 13px var(--en);letter-spacing:.12em;color:var(--sub);text-decoration:none;padding:6px 0}
-.nav a:hover{color:var(--peri)}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.hair{background:var(--hair)}
+.paper{background:var(--paper)}
+.dress{background:var(--dress);color:#f3f2f8;--line:rgba(243,242,248,.2)}
+.dress :focus-visible{outline-color:#fff}
+
+h2{font:900 clamp(30px,4.4vw,44px)/1.15 var(--jp);margin-bottom:clamp(24px,3.5vw,40px)}
+h3{font:700 17px/1.5 var(--jp)}
 
 /* 一番上 */
-.hero{
-  position:relative;display:grid;grid-template-columns:minmax(0,1fr) 440px;
-  min-height:620px;margin-top:24px;overflow:hidden;
-  border:1px solid var(--line);
-  background:linear-gradient(135deg,#151930 0%,#0d0f1b 62%);
-}
-.hero::before{
-  content:"";position:absolute;right:-150px;top:-90px;width:760px;height:760px;border-radius:50%;
-  background:
-    radial-gradient(closest-side,transparent 61.5%,rgba(170,178,255,.28) 62%,transparent 62.5%),
-    radial-gradient(closest-side,transparent 81.5%,rgba(170,178,255,.14) 82%,transparent 82.5%),
-    radial-gradient(closest-side,rgba(111,122,232,.42),rgba(111,122,232,.1) 58%,transparent 74%);
-  pointer-events:none;
-}
-.corner{position:absolute;width:22px;height:22px;border:2px solid var(--red);z-index:3;pointer-events:none}
-.corner.tl{left:12px;top:12px;border-right:0;border-bottom:0}
-.corner.br{right:12px;bottom:12px;border-left:0;border-top:0}
-.hero-body{position:relative;z-index:2;align-self:center;padding:64px 0 56px 52px;animation:rise .7s ease-out both}
-.hero-art{position:relative;z-index:1;overflow:hidden}
-.hero-art img{
-  position:absolute;top:26px;left:50%;width:440px;max-width:none;margin-left:-220px;
-  filter:drop-shadow(0 14px 36px rgba(0,0,0,.55));
-  animation:drop .9s cubic-bezier(.2,.7,.2,1) both;
-}
-.hero-art::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:152px;background:linear-gradient(transparent,#0d0f1b 88%)}
-@keyframes rise{from{opacity:0;transform:translateY(14px)}}
-@keyframes drop{from{opacity:0;transform:translateY(-18px)}}
-.eyebrow{font:700 13px var(--en);letter-spacing:.2em;color:var(--red)}
-.id{display:flex;align-items:center;gap:18px;margin:18px 0 20px}
-.avatar{flex:none;width:92px;height:92px;border-radius:50%;border:2px solid var(--peri);box-shadow:0 0 0 5px rgba(170,178,255,.14)}
-h1{font:400 clamp(60px,9.5vw,104px)/1.05 "Dela Gothic One",var(--jp);letter-spacing:.02em}
-.handle{font:600 16px var(--en);letter-spacing:.08em;color:var(--peri);margin-top:6px}
-.lead{font-weight:700;font-size:18px;line-height:1.75;max-width:27em;word-break:auto-phrase}
-.team{display:inline-block;margin-top:16px;padding:4px 12px;border:1px solid var(--line);background:rgba(170,178,255,.07);font-size:14px;color:var(--sub);text-decoration:none;transition:border-color .15s,color .15s}
-a.team:hover{border-color:var(--peri);color:var(--peri)}.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:1px solid var(--peri);font:700 15px var(--en);letter-spacing:.06em;color:var(--peri);text-decoration:none;transition:background .15s,color .15s}
-.btn:hover{background:rgba(170,178,255,.14)}
-.btn.main{background:var(--peri);color:#0b0c18}
-.btn.main:hover{background:#c6ccff}
-
-/* 各章 */
-.sec{padding-top:76px;scroll-margin-top:40px}
-.no{font:700 13px var(--en);letter-spacing:.2em;color:var(--red)}
-h2{font:900 28px/1.4 var(--jp);margin:2px 0 20px;display:flex;align-items:center;gap:14px}
-h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
-.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(232px,1fr))}
-.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
-.card{position:relative;display:block;background:var(--panel);border:1px solid var(--line);padding:16px 18px;color:var(--text);text-decoration:none}
-.card::after{content:"";position:absolute;top:-1px;right:-1px;border-top:14px solid var(--bg);border-left:14px solid transparent}
-a.card{transition:border-color .15s,background .15s,transform .15s}
-a.card:hover{border-color:var(--peri);background:var(--panel2);transform:translateY(-2px)}
-.note{margin-top:14px;color:var(--sub);font-size:14px}
+.hero{padding-bottom:0;padding-top:20px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px}
+.me{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:18px}
+.me img{width:40px;height:40px;border-radius:50%;border:2px solid var(--ink)}
+.nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:700;font-size:15px}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-bottom-color:var(--ink)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:0 4vw;align-items:end}
+.say{padding:clamp(40px,7vw,96px) 0 clamp(48px,7vw,104px)}
+h1{font:400 clamp(72px,11vw,136px)/1 var(--big);letter-spacing:.01em}
+.handle{font-weight:700;font-size:18px;margin-top:10px}
+.lead{font-weight:700;font-size:clamp(18px,2vw,21px);line-height:1.7;max-width:24em;margin-top:22px}
+.team{display:inline-block;margin-top:16px;font-weight:700;text-underline-offset:4px}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:2px solid var(--ink);border-radius:999px;font-weight:900;font-size:16px;text-decoration:none;transition:background .15s,color .15s}
+.btn:hover{background:var(--ink);color:var(--hair)}
+.btn.fill{background:var(--ink);color:#fff}
+.btn.fill:hover{background:#fff;color:var(--ink)}
+.dress .btn{border-color:#fff}
+.dress .btn:hover{background:#fff;color:var(--dress)}
+.dress .btn.fill{background:#fff;color:var(--dress)}
+.dress .btn.fill:hover{background:var(--hair);border-color:var(--hair)}
+.art{position:relative;height:clamp(420px,52vw,660px);overflow:hidden}
+.art img{position:absolute;top:28px;left:50%;width:min(100%,500px);transform:translateX(-50%);filter:drop-shadow(0 18px 30px rgba(30,28,80,.35))}
 
 /* リンク */
-.link{padding-right:44px}
-.link b{display:block;font:700 20px/1.4 var(--en)}
-.link span{display:block;color:var(--sub);font-size:14px;line-height:1.6}
-.link i{position:absolute;right:16px;bottom:12px;font:700 18px var(--en);font-style:normal;color:var(--peri)}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 36px}
+.links a{display:block;padding:18px 0 20px;border-top:1px solid var(--line);text-decoration:none}
+.links b{display:block;font-size:22px;line-height:1.3;font-weight:900}
+.links span{display:block;margin-top:4px;opacity:.72;font-size:15px}
+.links a:hover b{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
 
 /* 実績 */
-.rec{padding:22px 22px 20px;border-left:4px solid var(--red)}
-.rec .k{font:700 13px var(--en);letter-spacing:.16em;color:var(--sub)}
-.rec .k span{margin-left:10px;font:700 14px var(--jp);letter-spacing:0;color:var(--text)}
-.rec .big{font:900 clamp(28px,5.2vw,40px)/1.3 var(--jp);margin-top:8px;word-break:keep-all}
-.rec .season{font:700 22px/1.3 var(--en);color:var(--peri);margin-top:2px}
-.rec .extra{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);color:var(--sub)}
-.rec .extra b{font:700 20px var(--en);color:var(--text);margin:0 2px}
+.rec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 6vw}
+.rec h3{font-size:18px;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.rec .big{font:400 clamp(36px,5vw,58px)/1.15 var(--big);margin-top:20px;word-break:keep-all}
+.rec .when{font:400 clamp(22px,2.6vw,28px)/1.3 var(--big);margin-top:10px}
+.rec .more{margin-top:16px;font-weight:700;font-size:17px}
+.rec .more em{font-style:normal;color:var(--red)}
 
 /* 動画・note */
-.movie{padding:0;overflow:hidden}
-.movie img{width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--line)}
-.movie div{padding:14px 18px 16px}
-.tag{display:inline-block;font-size:12px;font-weight:700;line-height:1;padding:5px 8px;background:rgba(255,66,87,.14);color:#ff8794;margin-bottom:8px}
-.tag.free{background:rgba(170,178,255,.14);color:var(--peri)}
-.movie b,.article b{display:block;font-size:16px;line-height:1.6}
-.article{padding:18px 20px}
-.article span.go{display:block;margin-top:8px;font-size:14px;color:var(--peri)}
+.movies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 32px}
+.movies a{display:block;text-decoration:none}
+.movies img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;box-shadow:0 10px 26px rgba(30,28,80,.28);transition:transform .15s}
+.movies a:hover img{transform:translateY(-3px)}
+.movies small{display:block;margin-top:14px;font-weight:700;font-size:14px;opacity:.75}
+.movies b{display:block;font-size:18px;line-height:1.55;font-weight:900}
+.more-link{margin-top:32px;font-weight:700}
+.note{margin-top:clamp(56px,7vw,88px)}
+.note h2{margin-bottom:18px}
+.post{display:block;max-width:760px;padding:22px 0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);text-decoration:none}
+.post b{display:block;font-size:clamp(20px,2.4vw,26px);line-height:1.45;font-weight:900}
+.post span{display:block;margin-top:6px;font-weight:700;opacity:.75}
+.post:hover b{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
 
-/* 設定・デバイス */
-.set h3{font:700 15px var(--jp);color:var(--sub);margin-bottom:10px}
-.set h3 span{font:700 13px var(--en);letter-spacing:.16em;color:var(--red);margin-right:10px}
-.tiles{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));margin-bottom:26px}
-.tile{background:var(--panel);border:1px solid var(--line);padding:12px 14px}
-.tile span{display:block;font-size:13px;color:var(--sub);line-height:1.5}
-.tile b{display:block;font:700 28px/1.3 var(--en);word-break:keep-all}
-.tile b small{font:700 16px var(--jp)}
-dl{border-top:1px solid var(--line)}
-dl div{display:grid;grid-template-columns:10em 1fr;gap:14px;padding:12px 6px;border-bottom:1px solid var(--line)}
-dt{color:var(--sub);font-size:14px;padding-top:2px}
-dd{font-weight:700}
+/* 感度・デバイス */
+.kind{font-weight:900;font-size:18px;margin-bottom:12px}
+.nums{display:flex;flex-wrap:wrap;gap:22px 0;margin-bottom:44px}
+.nums div{padding:0 clamp(18px,3vw,36px);border-left:1px solid var(--line)}
+.nums div:first-child{padding-left:0;border-left:0}
+.nums span{display:block;font-size:14px;font-weight:700;opacity:.7}
+.nums b{display:block;font:400 clamp(34px,4.4vw,50px)/1.15 var(--big);white-space:nowrap}
+.nums b small{font:900 18px var(--jp);margin-left:4px}
+.dev{margin-top:clamp(56px,7vw,88px)}
+.dev dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
+.dev dl div{padding:16px 0;border-top:1px solid var(--line)}
+.dev dt{font-size:14px;font-weight:700;opacity:.65}
+.dev dd{font-size:19px;font-weight:900;line-height:1.45}
+.dev p{margin-top:24px;font-weight:700}
 
-/* 配信・お仕事 */
-.contact{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
-.contact .card{padding:20px 22px}
-.contact h3{font:700 17px var(--jp);margin-bottom:6px}
-.contact p{color:var(--sub);font-size:15px}
-.contact p b{color:var(--text)}
-.contact .btn{margin-top:14px}
+/* 配信・お仕事・チーム */
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.work > div{padding:22px 0 30px;border-top:1px solid var(--line)}
+.work h3{font-size:20px;font-weight:900;margin-bottom:6px}
+.work p{opacity:.85}
+.work .btn{margin-top:16px}
+.dress a:not(.btn){text-underline-offset:4px}
+.team-sec{margin-top:clamp(56px,7vw,88px)}
+.team-sec h2{margin-bottom:18px}
+footer{padding:28px max(5vw,16px) 40px;background:var(--dress);color:rgba(243,242,248,.65);font-size:14px;border-top:1px solid rgba(243,242,248,.14)}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
 
-footer{margin-top:80px;border-top:1px solid var(--line);padding:26px 0 40px;color:var(--sub);font-size:13px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
-
-@media(max-width:860px){
-  .nav{display:none}
-  .hero{grid-template-columns:1fr;min-height:0}
-  .hero::before{right:50%;margin-right:-300px;top:-110px;width:600px;height:600px}
-  .hero-art{order:-1;height:400px}
-  .hero-art img{top:22px;width:310px;margin-left:-155px}
-  .hero-art::after{height:130px}
-  .hero-body{padding:0 22px 36px;margin-top:-34px}
-  .grid.two,.contact{grid-template-columns:1fr}
-  .sec{padding-top:60px}
-  h2{font-size:24px}
+@media(max-width:820px){
+  .stage{grid-template-columns:1fr}
+  .say{padding:44px 0 28px}
+  .art{height:440px}
+  .art img{width:min(88%,360px);top:6px}
+  .rec,.movies,.work,.dev dl{grid-template-columns:1fr}
 }
 @media(max-width:480px){
-  .wrap{padding:0 14px}
-  .avatar{width:76px;height:76px}
-  .btn{padding:0 14px}
-  .cta{gap:8px}
-  .id{gap:14px}
-  .lead{font-size:17px}
-  .grid{grid-template-columns:1fr}
-  .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
-  dl div{grid-template-columns:1fr;gap:0;padding:10px 4px}
+  .hero{padding-top:14px}
+  .nav{flex-wrap:nowrap;overflow-x:auto;gap:12px;font-size:13.5px;width:100%;scrollbar-width:none}
+  .nav a{flex:none}
+  .say{padding:26px 0 22px}
+  h1{font-size:64px}
+  .lead{margin-top:16px}
+  .go{margin-top:22px}
+  .btn{padding:0 18px}
+  .nums div{flex:0 0 50%;padding:0 0 0 16px}
+  .nums div:nth-child(odd){padding-left:0;border-left:0}
 }
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *{animation:none!important;transition:none!important}
-}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 
-<div class="bar">
-  <div class="wrap">
-    <a class="brand" href="#top"><img src="img/icon.jpg" alt="" width="34" height="34">ふぇる<small>OFFICIAL</small></a>
-    <nav class="nav" aria-label="ページ内の移動">
-      <a href="#links">LINKS</a>
-      <a href="#record">RECORD</a>
-      <a href="#movie">MOVIE</a>
-      <a href="#settings">SETTINGS</a>
-      <a href="#device">DEVICE</a>
-      <a href="#contact">CONTACT</a>
-      <a href="#team">TEAM</a>
-    </nav>
-  </div>
-</div>
-
-<main class="wrap" id="top">
-
-<header class="hero">
-  <span class="corner tl" aria-hidden="true"></span><span class="corner br" aria-hidden="true"></span>
-  <div class="hero-body">
-    <p class="eyebrow">APEX LEGENDS / STREAMER</p>
-    <div class="id">
-      <img class="avatar" src="img/icon.jpg" alt="ふぇるのアイコン" width="92" height="92">
-      <div>
+<header class="band hair hero" id="top">
+  <div class="in">
+    <div class="top">
+      <a class="me" href="#top"><img src="img/icon.jpg" alt="" width="40" height="40">ふぇる</a>
+      <nav class="nav" aria-label="ページ内の移動">
+        <a href="#links">リンク</a>
+        <a href="#record">実績</a>
+        <a href="#movie">動画</a>
+        <a href="#settings">感度・デバイス</a>
+        <a href="#contact">お仕事</a>
+        <a href="#team">チーム</a>
+      </nav>
+    </div>
+    <div class="stage">
+      <div class="say">
         <h1>ふぇる</h1>
         <p class="handle">@Feru3dy</p>
+        <p class="lead">APEXをメインに、ランク配信・キル集・解説・コーチングをしています。キーマウもPADも両方やってます。</p>
+        <a class="team" href="https://x.com/ARAV_Esports" target="_blank" rel="noopener">@Arav_Esports ストリーマー部門所属</a>
+        <div class="go">
+          <a class="btn fill" href="https://www.youtube.com/@Feru3dy" target="_blank" rel="noopener">YouTube を見る</a>
+          <a class="btn" href="https://www.twitch.tv/feru3dy" target="_blank" rel="noopener">Twitch</a>
+          <a class="btn" href="https://x.com/Feru3dy" target="_blank" rel="noopener">X</a>
+        </div>
+      </div>
+      <div class="art">
+        <img src="img/feru.webp" alt="ふぇるの立ち絵。青紫の長い髪にけもの耳としっぽ、赤い目で、メイド服を着ている。" width="720" height="1704">
       </div>
     </div>
-    <p class="lead">APEXをメインに、ランク配信・キル集・解説・コーチングをしています。キーマウもPADも両方やってます。</p>
-    <a class="team" href="https://x.com/ARAV_Esports" target="_blank" rel="noopener">@Arav_Esports ストリーマー部門所属</a>
-    <div class="cta">
-      <a class="btn main" href="https://www.youtube.com/@Feru3dy" target="_blank" rel="noopener">YouTube を見る</a>
-      <a class="btn" href="https://www.twitch.tv/feru3dy" target="_blank" rel="noopener">Twitch</a>
-      <a class="btn" href="https://x.com/Feru3dy" target="_blank" rel="noopener">X</a>
-    </div>
-  </div>
-  <div class="hero-art">
-    <img src="img/feru.webp" alt="ふぇるの立ち絵。青紫の長い髪にけもの耳としっぽ、赤い目で、メイド服を着ている。" width="720" height="1704">
   </div>
 </header>
 
-<section class="sec" id="links">
-  <p class="no">01 / LINKS</p>
-  <h2>リンク</h2>
-  <div class="grid">
-    <a class="card link" href="https://www.youtube.com/@Feru3dy" target="_blank" rel="noopener"><b>YouTube</b><span>動画投稿のメイン</span><i aria-hidden="true">↗</i></a>
-    <a class="card link" href="https://www.twitch.tv/feru3dy" target="_blank" rel="noopener"><b>Twitch</b><span>配信。雑談やマイクラも</span><i aria-hidden="true">↗</i></a>
-    <a class="card link" href="https://x.com/Feru3dy" target="_blank" rel="noopener"><b>X</b><span>活動用のメインアカウント</span><i aria-hidden="true">↗</i></a>
-    <a class="card link" href="https://x.com/2ndFeru" target="_blank" rel="noopener"><b>X サブ</b><span>日常や動画制作の裏</span><i aria-hidden="true">↗</i></a>
-    <a class="card link" href="https://www.tiktok.com/@feru3dy" target="_blank" rel="noopener"><b>TikTok</b><span>動画投稿</span><i aria-hidden="true">↗</i></a>
-    <a class="card link" href="https://discord.gg/sQxE4mEhyx" target="_blank" rel="noopener"><b>Discord</b><span>コーチング募集や質問</span><i aria-hidden="true">↗</i></a>
-    <a class="card link" href="https://note.com/feru3dy" target="_blank" rel="noopener"><b>note</b><span>記事</span><i aria-hidden="true">↗</i></a>
-  </div></section>
+<main>
 
-<section class="sec" id="record">
-  <p class="no">02 / RECORD</p>
-  <h2>実績</h2>
-  <div class="grid two">
-    <div class="card rec">
-      <p class="k">KEY &amp; MOUSE<span>キーマウ</span></p>
-      <p class="big">プレデター維持</p>
-      <p class="season">S24〜S30</p>
-      <p class="extra">S30 は<b>98位</b>を維持</p>
-    </div>
-    <div class="card rec">
-      <p class="k">PAD<span>コントローラー</span></p>
-      <p class="big">ソロマスター</p>
-      <p class="season">S27 / S29</p>
-      <p class="extra">S30 は<b>マスター</b></p>
+<section class="band dress" id="links">
+  <div class="in">
+    <h2>リンク</h2>
+    <div class="links">
+      <a href="https://www.youtube.com/@Feru3dy" target="_blank" rel="noopener"><b>YouTube</b><span>動画投稿のメイン</span></a>
+      <a href="https://www.twitch.tv/feru3dy" target="_blank" rel="noopener"><b>Twitch</b><span>配信。雑談やマイクラも</span></a>
+      <a href="https://x.com/Feru3dy" target="_blank" rel="noopener"><b>X</b><span>活動用のメインアカウント</span></a>
+      <a href="https://x.com/2ndFeru" target="_blank" rel="noopener"><b>X サブ</b><span>日常や動画制作の裏</span></a>
+      <a href="https://www.tiktok.com/@feru3dy" target="_blank" rel="noopener"><b>TikTok</b><span>動画投稿</span></a>
+      <a href="https://discord.gg/sQxE4mEhyx" target="_blank" rel="noopener"><b>Discord</b><span>コーチング募集や質問</span></a>
+      <a href="https://note.com/feru3dy" target="_blank" rel="noopener"><b>note</b><span>記事</span></a>
     </div>
   </div>
 </section>
 
-<section class="sec" id="movie">
-  <p class="no">03 / MOVIE</p>
-  <h2>動画</h2>
-  <div class="grid two">
-    <a class="card movie" href="https://youtu.be/9IxOHcyCtxE" target="_blank" rel="noopener">
-      <img src="img/thumb-9IxOHcyCtxE.jpg" alt="" width="640" height="360" loading="lazy">
-      <div><span class="tag">自己紹介</span><b>【初自己紹介】活動歴2年なのに1度も自己紹介してなかった件</b></div>
-    </a>
-    <a class="card movie" href="https://youtu.be/oBUrwPN7TIw" target="_blank" rel="noopener">
-      <img src="img/thumb-oBUrwPN7TIw.jpg" alt="" width="640" height="360" loading="lazy">
-      <div><span class="tag">質問コーナー</span><b>【今なら古参です】視聴者から来た質問に返答していくコーナー</b></div>
-    </a>
-    <a class="card movie" href="https://youtu.be/pBNFpeY6Nhk" target="_blank" rel="noopener">
-      <img src="img/thumb-pBNFpeY6Nhk.jpg" alt="" width="640" height="360" loading="lazy">
-      <div><span class="tag">デバイス紹介</span><b>【デバイス紹介】元ダイヤスタックキーマウプレによる最強デバイス&amp;感度</b></div>
-    </a>
-    <a class="card movie" href="https://youtu.be/9WnvBDPxN-E" target="_blank" rel="noopener">
-      <img src="img/thumb-9WnvBDPxN-E.jpg" alt="" width="640" height="360" loading="lazy">
-      <div><span class="tag">コーチング</span><b>【プレ常連】キーマウ7000時間がコーチング始めます</b></div>
-    </a>
-  </div>
-  <p class="note">ほかの動画は <a href="https://www.youtube.com/@Feru3dy/videos" target="_blank" rel="noopener">YouTube チャンネル</a> で見られます。</p>
-</section>
-
-<section class="sec" id="note">
-  <p class="no">04 / NOTE</p>
-  <h2>note</h2>
-  <div class="grid two">
-    <a class="card article" href="https://note.com/feru3dy/n/n5ee8ad203bf2" target="_blank" rel="noopener"><span class="tag free">無料</span><b>弱い人がプラダイ帯で停滞している原因5選</b><span class="go">note で読む ↗</span></a>  </div>
-</section>
-
-<section class="sec set" id="settings">
-  <p class="no">05 / SETTINGS</p>
-  <h2>感度設定</h2>
-  <h3><span>KEY &amp; MOUSE</span>キーマウ</h3>
-  <div class="tiles">
-    <div class="tile"><span>DPI</span><b>1600</b></div>
-    <div class="tile"><span>ゲーム内感度</span><b>0.7</b></div>
-    <div class="tile"><span>ADS</span><b>1.05</b></div>
-    <div class="tile"><span>視野角</span><b>110</b></div>
-    <div class="tile"><span>縦横比</span><b>16:9</b></div>
-  </div>
-  <h3><span>PAD</span>コントローラー</h3>
-  <div class="tiles">
-    <div class="tile"><span>感度</span><b>4-1 <small>リニア</small></b></div>
-    <div class="tile"><span>ADS</span><b>2.85</b></div>
-  </div>
-</section>
-
-<section class="sec" id="device">
-  <p class="no">06 / DEVICE</p>
-  <h2>使用デバイス</h2>
-  <dl>
-    <div><dt>マウス</dt><dd>Finalmouse Frostlord Classic</dd></div>
-    <div><dt>キーボード</dt><dd>Logicool PRO X TKL RAPID</dd></div>
-    <div><dt>マウスパッド</dt><dd>Wallhack SP-004A</dd></div>
-    <div><dt>マウスソール</dt><dd>GHOSTGLIDES CYCLONE PRO DOTS</dd></div>
-    <div><dt>グリップテープ</dt><dd>Meow Gaming UltraGlide 010</dd></div>
-    <div><dt>コントローラー</dt><dd>GameSir G7 Pro 8K</dd></div>
-    <div><dt>ヘッドホン</dt><dd>SONY INZONE H9 II</dd></div>
-  </dl>
-  <p class="note">くわしい紹介は <a href="https://youtu.be/pBNFpeY6Nhk" target="_blank" rel="noopener">デバイス紹介の動画</a> で話しています。</p>
-</section>
-
-<section class="sec" id="contact">
-  <p class="no">07 / CONTACT</p>
-  <h2>配信・お仕事</h2>
-  <div class="contact">
-    <div class="card">
-      <h3>配信</h3>
-      <p>Twitch と YouTube で同時配信しています（時間は不定期）。</p>
-    </div>
-    <div class="card">
-      <h3>コーチング・質問</h3>
-      <p>コーチングの募集や質問は Discord サーバーで受け付けています。コーチングの内容は <a href="https://youtu.be/9WnvBDPxN-E" target="_blank" rel="noopener">こちらの動画</a> をどうぞ。</p>
-      <a class="btn" href="https://discord.gg/sQxE4mEhyx" target="_blank" rel="noopener">Discord に参加する</a>
-    </div>
-    <div class="card">
-      <h3>お仕事のご依頼</h3>
-      <p>お仕事のご依頼は X の DM までお願いします。</p>
-      <a class="btn main" href="https://x.com/Feru3dy" target="_blank" rel="noopener">X を開く</a>
-    </div>
-    <div class="card">
-      <h3>ファンアート</h3>
-      <p>X のタグは <b>#ふ絵る</b> です（動画等で使う可能性があります）。</p>
+<section class="band paper" id="record">
+  <div class="in">
+    <h2>実績</h2>
+    <div class="rec">
+      <div>
+        <h3>キーマウ</h3>
+        <p class="big">プレデター維持</p>
+        <p class="when">S24〜S30</p>
+        <p class="more">S30 は <em>98位</em> を維持</p>
+      </div>
+      <div>
+        <h3>PAD</h3>
+        <p class="big">ソロマスター</p>
+        <p class="when">S27 / S29</p>
+        <p class="more">S30 は <em>マスター</em></p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="sec" id="team">
-  <p class="no">08 / TEAM</p>
-  <h2>所属チーム</h2>
-  <div class="grid">
-    <a class="card link" href="https://x.com/ARAV_Esports" target="_blank" rel="noopener"><b>ARAV</b><span>チームの X（@ARAV_Esports）</span><i aria-hidden="true">↗</i></a>
-    <a class="card link" href="https://ghghiii66.wixsite.com/aravesports" target="_blank" rel="noopener"><b>ARAV Esports</b><span>チームの公式サイト</span><i aria-hidden="true">↗</i></a>
+<section class="band hair" id="movie">
+  <div class="in">
+    <h2>動画</h2>
+    <div class="movies">
+      <a href="https://youtu.be/9IxOHcyCtxE" target="_blank" rel="noopener">
+        <img src="img/thumb-9IxOHcyCtxE.jpg" alt="" width="640" height="360" loading="lazy">
+        <small>自己紹介</small><b>【初自己紹介】活動歴2年なのに1度も自己紹介してなかった件</b>
+      </a>
+      <a href="https://youtu.be/oBUrwPN7TIw" target="_blank" rel="noopener">
+        <img src="img/thumb-oBUrwPN7TIw.jpg" alt="" width="640" height="360" loading="lazy">
+        <small>質問コーナー</small><b>【今なら古参です】視聴者から来た質問に返答していくコーナー</b>
+      </a>
+      <a href="https://youtu.be/pBNFpeY6Nhk" target="_blank" rel="noopener">
+        <img src="img/thumb-pBNFpeY6Nhk.jpg" alt="" width="640" height="360" loading="lazy">
+        <small>デバイス紹介</small><b>【デバイス紹介】元ダイヤスタックキーマウプレによる最強デバイス&amp;感度</b>
+      </a>
+      <a href="https://youtu.be/9WnvBDPxN-E" target="_blank" rel="noopener">
+        <img src="img/thumb-9WnvBDPxN-E.jpg" alt="" width="640" height="360" loading="lazy">
+        <small>コーチング</small><b>【プレ常連】キーマウ7000時間がコーチング始めます</b>
+      </a>
+    </div>
+    <p class="more-link">ほかの動画は <a href="https://www.youtube.com/@Feru3dy/videos" target="_blank" rel="noopener">YouTube チャンネル</a> で見られます。</p>
+
+    <div class="note" id="note">
+      <h2>note</h2>
+      <a class="post" href="https://note.com/feru3dy/n/n5ee8ad203bf2" target="_blank" rel="noopener"><b>弱い人がプラダイ帯で停滞している原因5選</b><span>無料で読めます（note）</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band paper" id="settings">
+  <div class="in">
+    <h2>感度設定</h2>
+    <p class="kind">キーマウ</p>
+    <div class="nums">
+      <div><span>DPI</span><b>1600</b></div>
+      <div><span>ゲーム内感度</span><b>0.7</b></div>
+      <div><span>ADS</span><b>1.05</b></div>
+      <div><span>視野角</span><b>110</b></div>
+      <div><span>縦横比</span><b>16:9</b></div>
+    </div>
+    <p class="kind">PAD</p>
+    <div class="nums">
+      <div><span>感度</span><b>4-1<small>リニア</small></b></div>
+      <div><span>ADS</span><b>2.85</b></div>
+    </div>
+
+    <div class="dev" id="device">
+      <h2>使用デバイス</h2>
+      <dl>
+        <div><dt>マウス</dt><dd>Finalmouse Frostlord Classic</dd></div>
+        <div><dt>キーボード</dt><dd>Logicool PRO X TKL RAPID</dd></div>
+        <div><dt>マウスパッド</dt><dd>Wallhack SP-004A</dd></div>
+        <div><dt>マウスソール</dt><dd>GHOSTGLIDES CYCLONE PRO DOTS</dd></div>
+        <div><dt>グリップテープ</dt><dd>Meow Gaming UltraGlide 010</dd></div>
+        <div><dt>コントローラー</dt><dd>GameSir G7 Pro 8K</dd></div>
+        <div><dt>ヘッドホン</dt><dd>SONY INZONE H9 II</dd></div>
+      </dl>
+      <p>くわしい紹介は <a href="https://youtu.be/pBNFpeY6Nhk" target="_blank" rel="noopener">デバイス紹介の動画</a> で話しています。</p>
+    </div>
+  </div>
+</section>
+
+<section class="band dress" id="contact">
+  <div class="in">
+    <h2>配信・お仕事</h2>
+    <div class="work">
+      <div>
+        <h3>配信</h3>
+        <p>Twitch と YouTube で同時配信しています（時間は不定期）。</p>
+      </div>
+      <div>
+        <h3>お仕事のご依頼</h3>
+        <p>お仕事のご依頼は X の DM までお願いします。</p>
+        <a class="btn fill" href="https://x.com/Feru3dy" target="_blank" rel="noopener">X を開く</a>
+      </div>
+      <div>
+        <h3>コーチング・質問</h3>
+        <p>コーチングの募集や質問は Discord サーバーで受け付けています。コーチングの内容は <a href="https://youtu.be/9WnvBDPxN-E" target="_blank" rel="noopener">こちらの動画</a> をどうぞ。</p>
+        <a class="btn" href="https://discord.gg/sQxE4mEhyx" target="_blank" rel="noopener">Discord に参加する</a>
+      </div>
+      <div>
+        <h3>ファンアート</h3>
+        <p>X のタグは <b>#ふ絵る</b> です（動画等で使う可能性があります）。</p>
+      </div>
+    </div>
+
+    <div class="team-sec" id="team">
+      <h2>所属チーム</h2>
+      <div class="links">
+        <a href="https://x.com/ARAV_Esports" target="_blank" rel="noopener"><b>ARAV</b><span>チームの X（@ARAV_Esports）</span></a>
+        <a href="https://ghghiii66.wixsite.com/aravesports" target="_blank" rel="noopener"><b>ARAV Esports</b><span>チームの公式サイト</span></a>
+      </div>
+    </div>
   </div>
 </section>
 
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="in">
     <p>© ふぇる</p>
     <p>情報は2026年12月23日時点のものです。</p>
   </div>
