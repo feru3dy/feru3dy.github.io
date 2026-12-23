@@ -175,7 +175,7 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24p
       <div class="say">
         <h1>ふぇる</h1>
         <p class="handle">@Feru3dy</p>
-        <p class="prof">17歳・誕生日 3月26日</p>
+        <p class="prof"><span id="age">17</span>歳・誕生日 3月26日</p>
         <p class="lead">APEXをメインに、ランク配信・キル集・解説・コーチングをしています。キーマウもPADも両方やってます。</p>
         <a class="team" href="https://x.com/ARAV_Esports" target="_blank" rel="noopener">@Arav_Esports ストリーマー部門所属</a>
         <div class="go">
@@ -333,5 +333,16 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24p
   </div>
 </footer>
 
+<script>
+{
+  // 誕生日 2009年3月26日。その日の時点で年齢が1つ増える（見る人の端末の日付で計算）
+  const born = {y: 2009, m: 3, d: 26};
+  const now = new Date();
+  const y = now.getFullYear(), m = now.getMonth() + 1, d = now.getDate();
+  const before = m < born.m || (m === born.m && d < born.d);
+  const age = y - born.y - (before ? 1 : 0);
+  if (age > 0 && age < 120) document.getElementById('age').textContent = age;
+}
+</script>
 </body>
 </html>
